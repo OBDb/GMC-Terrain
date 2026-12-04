@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TERRAIN_TID_RL: 2416024752
   response: 6410762400890019CB0
+- expected_values:
+    TERRAIN_TID_RL: 3264315574
+  response: 64107624008C29180B6

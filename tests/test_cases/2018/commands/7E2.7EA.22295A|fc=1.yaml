@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TERRAIN_TF_T_FLTED: 53
   response: 7EA0462295A5D
+- expected_values:
+    TERRAIN_TF_T_FLTED: 67
+  response: 7EA0462295A6B

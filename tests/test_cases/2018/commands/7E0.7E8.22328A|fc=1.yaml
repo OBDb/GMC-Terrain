@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_BP_DES: 41.14
   response: 7E80562328A1012
 - expected_values:
+    TERRAIN_BP_DES: 54.92
+  response: 7E80562328A1574
+- expected_values:
     TERRAIN_BP_DES: 59.98
   response: 7E80562328A176E
 - expected_values:

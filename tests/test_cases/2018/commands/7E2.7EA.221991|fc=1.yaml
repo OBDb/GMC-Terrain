@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_TC_SLIP_VSS: 7.125
   response: 7EA056219910039
 - expected_values:
+    TERRAIN_TC_SLIP_VSS: 30.75
+  response: 7EA0562199100F6
+- expected_values:
     TERRAIN_TC_SLIP_VSS: 40.5
   response: 7EA056219910144
 - expected_values:

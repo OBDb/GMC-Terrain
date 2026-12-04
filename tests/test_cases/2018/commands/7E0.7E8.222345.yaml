@@ -10,5 +10,8 @@ test_cases:
     TERRAIN_EOP: 212
   response: '7E80462234535'
 - expected_values:
+    TERRAIN_EOP: 216
+  response: '7E80462234536'
+- expected_values:
     TERRAIN_EOP: 224
   response: '7E80462234538'

@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     TERRAIN_AC_HIGH_SIDE_P: 101
   response: '7E80462156432'
+- expected_values:
+    TERRAIN_AC_HIGH_SIDE_P: 171.7
+  response: '7E80462156455'

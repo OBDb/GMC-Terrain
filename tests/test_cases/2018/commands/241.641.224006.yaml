@@ -1,5 +1,8 @@
 command_id: 241.641.224006
 test_cases:
 - expected_values:
+    TERRAIN_TID_FR: 2015283677
+  response: 64107624006781EC9DD
+- expected_values:
     TERRAIN_TID_FR: 2416037847
   response: 641076240069001CFD7

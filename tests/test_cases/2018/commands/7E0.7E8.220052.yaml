@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220052
 test_cases:
 - expected_values:
+    TERRAIN_ETHANOL_CONTENT_FUEL: 0
+  response: '7E80462005200'
+- expected_values:
     TERRAIN_ETHANOL_CONTENT_FUEL: 9.80392
   response: '7E80462005219'

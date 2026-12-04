@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TERRAIN_CRUISE_CTRL_STAT: 0
   response: '7E80462206700'
+- expected_values:
+    TERRAIN_CRUISE_CTRL_STAT: 128
+  response: '7E80462206780'

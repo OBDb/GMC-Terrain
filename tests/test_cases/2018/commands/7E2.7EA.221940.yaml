@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TERRAIN_ATF_T: 53
   response: 7EA046219405D
+- expected_values:
+    TERRAIN_ATF_T: 67
+  response: 7EA046219406B

@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     TERRAIN_COOLING_FAN_MOTOR_CMD: 8.62745
   response: 7E8046213AF16
+- expected_values:
+    TERRAIN_COOLING_FAN_MOTOR_CMD: 23.92157
+  response: 7E8046213AF3D
