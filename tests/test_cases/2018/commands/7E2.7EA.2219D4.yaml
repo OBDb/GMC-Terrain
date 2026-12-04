@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_CLU_SLIP_C3_RING: 0
   response: 7EA056219D40000
 - expected_values:
+    TERRAIN_CLU_SLIP_C3_RING: 1558.25
+  response: 7EA056219D41859
+- expected_values:
     TERRAIN_CLU_SLIP_C3_RING: 1581.25
   response: 7EA056219D418B5
 - expected_values:

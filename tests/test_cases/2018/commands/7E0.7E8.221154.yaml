@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TERRAIN_EOT_CALC: 83
   response: 7E8046211547B
+- expected_values:
+    TERRAIN_EOT_CALC: 94
+  response: '7E80462115486'

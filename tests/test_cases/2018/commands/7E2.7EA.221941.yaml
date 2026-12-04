@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_TRANS_ISS: 0
   response: 7EA056219410000
 - expected_values:
+    TERRAIN_TRANS_ISS: 1553.75
+  response: 7EA056219411847
+- expected_values:
     TERRAIN_TRANS_ISS: 1604
   response: 7EA056219411910
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_MAF: 3.16
   response: 7E805620010013C
 - expected_values:
+    TERRAIN_MAF: 3.95
+  response: 7E805620010018B
+- expected_values:
     TERRAIN_MAF: 8.93
   response: 7E805620010037D
 - expected_values:

@@ -5,6 +5,30 @@ test_cases:
     O2S11_CURRENT: -0.17578
   response: 7E80641347D847FD3
 - expected_values:
+    LAMBDA11_CURRENT: 0.98776
+    O2S11_CURRENT: -0.13281
+  response: 7E80641347E6F7FDE
+- expected_values:
+    LAMBDA11_CURRENT: 0.99149
+    O2S11_CURRENT: -0.10938
+  response: 7E80641347EE97FE4
+- expected_values:
+    LAMBDA11_CURRENT: 0.99518
+    O2S11_CURRENT: -0.08984
+  response: 7E80641347F627FE9
+- expected_values:
+    LAMBDA11_CURRENT: 0.99893
+    O2S11_CURRENT: -0.06641
+  response: 7E80641347FDD7FEF
+- expected_values:
     LAMBDA11_CURRENT: 1.00424
     O2S11_CURRENT: -0.04688
   response: 7E8064134808B7FF4
+- expected_values:
+    LAMBDA11_CURRENT: 1.01022
+    O2S11_CURRENT: -0.02344
+  response: 7E8064134814F7FFA
+- expected_values:
+    LAMBDA11_CURRENT: 1.0162
+    O2S11_CURRENT: 0
+  response: '7E806413482138000'

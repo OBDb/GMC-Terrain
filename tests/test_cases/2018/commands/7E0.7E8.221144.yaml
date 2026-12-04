@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     TERRAIN_CABIN_AC_HIGH_SIDE_V: 1.22
   response: 7E8046211443D
+- expected_values:
+    TERRAIN_CABIN_AC_HIGH_SIDE_V: 1.9
+  response: 7E8046211445F

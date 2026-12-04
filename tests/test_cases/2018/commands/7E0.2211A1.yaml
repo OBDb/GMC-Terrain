@@ -4,6 +4,9 @@ test_cases:
     TERRAIN_RUNTM: 460
   response: 7E8056211A101CC
 - expected_values:
+    TERRAIN_RUNTM: 477
+  response: 7E8056211A101DD
+- expected_values:
     TERRAIN_RUNTM: 530
   response: 7E8056211A10212
 - expected_values:

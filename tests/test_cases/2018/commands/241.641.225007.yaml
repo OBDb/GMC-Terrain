@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TERRAIN_TP_RR_241: 220
   response: 641056250070DC0
+- expected_values:
+    TERRAIN_TP_RR_241: 264
+  response: '641056250071080'

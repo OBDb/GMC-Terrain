@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.221141
 test_cases:
 - expected_values:
+    TERRAIN_IGN_1_V: 13.8
+  response: 7E8046211418A
+- expected_values:
+    TERRAIN_IGN_1_V: 13.9
+  response: 7E8046211418B
+- expected_values:
     TERRAIN_IGN_1_V: 14.2
   response: 7E8046211418E
 - expected_values:

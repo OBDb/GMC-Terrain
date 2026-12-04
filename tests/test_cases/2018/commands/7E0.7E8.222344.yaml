@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     TERRAIN_EOP_ABS: 324
   response: '7E80462234451'
+- expected_values:
+    TERRAIN_EOP_ABS: 336
+  response: '7E80462234454'

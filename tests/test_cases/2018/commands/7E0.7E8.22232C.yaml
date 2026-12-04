@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TERRAIN_AIR_TEMP_AMBIENT_2: 13
   response: 7E80462232C35
+- expected_values:
+    TERRAIN_AIR_TEMP_AMBIENT_2: 17
+  response: 7E80462232C39
